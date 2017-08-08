@@ -3,7 +3,9 @@ Welcome to the function wiki!
 
 ## Building genesets
 
-Disease genes from OMIM (also available: GWASCAT and HGMD), propagated with Disease Ontology
+Supported databases: OMIM, HGMD, GWASCAT, GO
+
+Disease genes from OMIM, propagated with Disease Ontology
 
     python flib/utils/build_genesets.py -o disease.gmt -d OMIM -p
 
