@@ -13,11 +13,13 @@ Human gene ontology, biological process genes, filtered by experimental evidence
 
     python flib/utils/build_genesets.py -o gene-ontology.gmt -d GO -n biological_process -e EXP IDA IPI IMP IGI IEP -p
 
-### Run linear SVM disease prediction with a functional network
+### Run linear SVM prediction with a functional network
+
+Disease gene prediction:
 
     python flib/utils/svm.py -i [global_average.dab] -o [out dir] -g disease.gmt -s files/do_slim.txt -y DO -a
 
-### Run linear SVM function prediction with a functional network
+Biological process prediction:
 
     python flib/utils/svm.py -i [global_average.dab] -o [out dir] -g go.gmt -s files/go_neg_slim.txt -y GO -a
 
